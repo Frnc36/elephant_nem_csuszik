@@ -1,0 +1,60 @@
+*{
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt;
+    color: #272f32 ;
+}
+
+body{
+    background-image: url(kepek/hatterem3.jpg);
+}
+
+#tartalom{
+    margin: auto auto;
+    width: 600px;
+    background-color: white;/*#272f32*/
+    padding: 10pt;
+    
+}
+
+#tartalom h1, h2{
+    text-transform: uppercase;
+    text-align: left;
+    font-family: 'sans-serif';
+    clear: both;
+}
+
+#cim{
+    border-bottom: solid 1px black;
+}
+
+.bal img{
+    width: auto;
+    border: solid gray 1px;
+    padding: 2px;
+    float: left;
+    margin: 10px;
+    clear: both;
+}
+
+#jobb img{
+    width: auto;
+    border: solid gray 1px;
+    padding: 2px;
+    float: right;
+    margin: 10px;
+    clear: both;
+    width: 40%;
+}
+
+#jobb{
+ 
+}
+
+.bal{
+   
+}
+
+#break{
+    clear: both;
+}
